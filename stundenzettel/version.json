@@ -1,8 +1,8 @@
 {
   "app": "Stundenzettel",
-  "version": "2.4.0",
-  "date": "31.10.2026",
-  "notes": "Neu: Adresse des Arbeitgebers je Profil – auch per „Teilen“ aus Google Maps übernehmen. Standort des Arbeitsplatzes speichern (nur auf Knopfdruck). Tagesliste immer zweizeilig. Datenschutzerklärung und Urheberrecht ergänzt.",
-  "notes_en": "New: employer address per profile – also taken over by sharing a place from Google Maps. Save the workplace location (only on tap). Day list always on two lines. Privacy policy and copyright notice extended.",
+  "version": "2.4.1",
+  "date": "01.11.2026",
+  "notes": "Neu: Adresse des Arbeitgebers aus Google Maps per Kopieren und Einfügen – die App teilt sie automatisch in Straße, PLZ und Ort auf. Dazu aus 2.4.0: Standort des Arbeitsplatzes, Tagesliste zweizeilig, Datenschutz und Urheberrecht ergänzt.",
+  "notes_en": "New: employer address from Google Maps by copy and paste – split into street, postcode and town automatically. Also from 2.4.0: workplace location, day list on two lines, privacy policy and copyright extended.",
   "url": "https://github.com/AlTaMarCoder/Stundenzettel/releases/latest"
 }
