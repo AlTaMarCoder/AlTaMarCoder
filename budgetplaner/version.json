@@ -1,8 +1,8 @@
 {
   "app": "Budgetplaner",
-  "version": "0.4.0",
+  "version": "0.4.1",
   "date": "28.11.2026",
-  "notes": "Neu: Auswertung mit Verlauf, Ausgaben je Kategorie und Ausblick, Import von Sparkasse und anderen Banken, Umbuchen, App-Sperre, Meine Konten und Karten, Designs und Verwaltung wie beim Stundenzettel, sechs Sprachen und Widget.",
-  "notes_en": "New: analysis with history, expenses by category and outlook, import from Sparkasse and other banks, reassigning, app lock, my accounts and cards, designs and settings like the timesheet app, six languages and a widget.",
+  "notes": "Neu: Design wie der Stundenzettel – drei Designs im Glas-Look (Standard, Rosé, Graphit), Schrift Inter, eigene Designs im Glas-Look.",
+  "notes_en": "New: design like the timesheet app – three glass designs (Standard, Rosé, Graphite), Inter font, own designs in the glass look.",
   "url": "https://github.com/AlTaMarCoder/Budgetplaner/releases/latest"
 }
