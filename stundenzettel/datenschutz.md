@@ -49,7 +49,7 @@ Anfragen zu Nutzungsrechten und Lizenzen richte bitte an kontakt@altamarcoder.de
 
 Der Name „AlTaMarCoder“ und das Logo (weißer Coton de Tuléar) sind Kennzeichen des Urhebers und dürfen nicht für andere Apps, Angebote oder Veröffentlichungen verwendet werden. Ein Nutzungsvorbehalt für Text und Data Mining nach § 44b UrhG wird ausdrücklich erklärt: Programmcode, Texte und Gestaltung der App dürfen nicht für das Training oder den Aufbau anderer Software, KI-Modelle oder Datensammlungen ausgewertet werden.
 
-**Fremde Bestandteile:** Die App enthält die Schriften Archivo (© The Archivo Project Authors) sowie IBM Plex Sans und IBM Plex Mono (© IBM Corp.), jeweils lizenziert unter der SIL Open Font License 1.1 (openfontlicense.org); für sie gelten die Bedingungen dieser Lizenz. Die Feiertagsregeln beruhen auf den gesetzlichen Bestimmungen der Länder. Google, Google Maps, Google Play, Gmail, WhatsApp, Excel und Android sind Marken der jeweiligen Inhaber; ihre Nennung dient nur der Beschreibung. Firmennamen, Logos und Firmen-Designs, die du einträgst oder lädst, gehören den jeweiligen Firmen.
+**Fremde Bestandteile:** Die App enthält die Schriften Inter (© The Inter Project Authors) und IBM Plex Mono (© IBM Corp.), jeweils lizenziert unter der SIL Open Font License 1.1 (openfontlicense.org); für sie gelten die Bedingungen dieser Lizenz. Die Feiertagsregeln beruhen auf den gesetzlichen Bestimmungen der Länder. Google, Google Maps, Google Play, Gmail, WhatsApp, Excel und Android sind Marken der jeweiligen Inhaber; ihre Nennung dient nur der Beschreibung. Firmennamen, Logos und Firmen-Designs, die du einträgst oder lädst, gehören den jeweiligen Firmen.
 
 ## 7. Gewährleistung und Haftung
 
@@ -112,7 +112,7 @@ Please send requests for rights of use and licences to kontakt@altamarcoder.de. 
 
 The name “AlTaMarCoder” and the logo (white Coton de Tuléar) are the author’s identifiers and may not be used for other apps, offers or publications. A reservation of rights for text and data mining under section 44b UrhG is expressly declared: the app’s program code, texts and design may not be analysed for training or building other software, AI models or data collections.
 
-**Third-party components:** the app contains the fonts Archivo (© The Archivo Project Authors) and IBM Plex Sans and IBM Plex Mono (© IBM Corp.), each licensed under the SIL Open Font License 1.1 (openfontlicense.org); the terms of that licence apply to them. The public holiday rules are based on the statutory provisions of the German states. Google, Google Maps, Google Play, Gmail, WhatsApp, Excel and Android are trademarks of their respective owners and are named for description only. Company names, logos and company designs that you enter or load belong to the respective companies.
+**Third-party components:** the app contains the fonts Inter (© The Inter Project Authors) and IBM Plex Mono (© IBM Corp.), each licensed under the SIL Open Font License 1.1 (openfontlicense.org); the terms of that licence apply to them. The public holiday rules are based on the statutory provisions of the German states. Google, Google Maps, Google Play, Gmail, WhatsApp, Excel and Android are trademarks of their respective owners and are named for description only. Company names, logos and company designs that you enter or load belong to the respective companies.
 
 ## 7. Warranty and liability
 

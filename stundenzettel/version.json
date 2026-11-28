@@ -1,8 +1,8 @@
 {
   "app": "Stundenzettel",
-  "version": "2.5.0",
-  "date": "27.11.2026",
-  "notes": "Neu: Design „Glas“ – heller Hintergrund mit weichen Farbflächen, halbdurchsichtige Karten und runde Knöpfe. Einschalten unter Verwaltung → Sprache, Design und Bedienung → Design.",
-  "notes_en": "New: “Glass” design – light background with soft colour areas, translucent cards and round buttons. Switch it on under Settings → Language, design and operation → Design.",
+  "version": "2.6.0",
+  "date": "28.11.2026",
+  "notes": "Neu: Glas-Look für alle Designs – Standard in Petrol wie der Budgetplaner, dazu Rosé und Graphit sowie eigene Design-Dateien in ihren Farben. Neue Schrift Inter.",
+  "notes_en": "New: glass look for all designs – standard in teal like the budget planner, plus Rosé, Graphite and own design files in their colours. New Inter font.",
   "url": "https://github.com/AlTaMarCoder/Stundenzettel/releases/latest"
 }
