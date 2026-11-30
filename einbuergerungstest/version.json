@@ -1,8 +1,8 @@
 {
     "app":  "Einbürgerungstest",
-    "version":  "1.1.0",
+    "version":  "1.2.0",
     "date":  "30.11.2026",
-    "notes":  "Schriftgröße (Zoom): Die App übernimmt jetzt die Schriftgröße, die am Handy eingestellt ist. Beim Lernen und in der Prüfung gibt es oben rechts die Knöpfe A− und A+. Fest einstellen lässt sich die Größe unter Verwaltung → „Übersetzung, Design und Bedienung“: 90 %, 100 %, 115 %, 130 % oder 150 %.",
-    "notes_en":  "New: text size follows your phone setting, plus A−/A+ buttons when learning and in the exam.",
+    "notes":  "Übersetzung wie die deutsche Frage: Die übersetzte Frage steht jetzt genauso groß da, und jede Antwort hat ihre eigene Kachel. Man kann die Frage oben auf Deutsch oder unten in der Übersetzung beantworten. Beide zählen gleich, weil die Reihenfolge der Antworten identisch ist. Richtige und falsche Antwort werden in beiden Kacheln markiert.",
+    "notes_en":  "The translation now looks like the German question, and you can answer by tapping either the German or the translated answer.",
     "url":  "https://github.com/AlTaMarCoder/Einbuergerungstest/releases/latest"
 }
