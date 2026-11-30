@@ -1,0 +1,8 @@
+{
+    "app":  "Einbürgerungstest",
+    "version":  "1.1.0",
+    "date":  "30.11.2026",
+    "notes":  "Schriftgröße (Zoom): Die App übernimmt jetzt die Schriftgröße, die am Handy eingestellt ist. Beim Lernen und in der Prüfung gibt es oben rechts die Knöpfe A− und A+. Fest einstellen lässt sich die Größe unter Verwaltung → „Übersetzung, Design und Bedienung“: 90 %, 100 %, 115 %, 130 % oder 150 %.",
+    "notes_en":  "New: text size follows your phone setting, plus A−/A+ buttons when learning and in the exam.",
+    "url":  "https://github.com/AlTaMarCoder/Einbuergerungstest/releases/latest"
+}
