@@ -21,10 +21,10 @@ Die Verarbeitung dient allein deiner eigenen Prüfungsvorbereitung (Art. 6 Abs. 
 ## 3. Wann verlassen Daten das Handy?
 
 - **Nur wenn du es auslöst:** beim Teilen einer Sicherung. Empfänger und App (z. B. Google Drive, Gmail) wählst du selbst; dort gelten deren Datenschutzbestimmungen.
-- **Update-Prüfung (nur APK-Version):** Höchstens einmal am Tag lädt die App eine kleine Versionsdatei von GitHub (raw.githubusercontent.com, GitHub Inc., USA). Dabei wird technisch bedingt die IP-Adresse deines Handys an GitHub übertragen und kann dort nach den Datenschutzbestimmungen von GitHub verarbeitet werden, auch in den USA. Es werden keine Daten aus der App gesendet. Rechtsgrundlage ist das berechtigte Interesse, dich auf neue Versionen und korrigierte Fragen hinzuweisen (Art. 6 Abs. 1 lit. f DSGVO). Die automatische Prüfung lässt sich in der App jederzeit ausschalten. Die Play-Store-Version prüft nicht und hat keine Internet-Berechtigung.
+- **Update-Prüfung (nur APK-Version):** Höchstens einmal am Tag lädt die App eine kleine Versionsdatei von GitHub (raw.githubusercontent.com, GitHub Inc., USA). Dabei wird technisch bedingt die IP-Adresse deines Handys an GitHub übertragen und kann dort nach den Datenschutzbestimmungen von GitHub verarbeitet werden, auch in den USA. GitHub ist nach dem EU-US Data Privacy Framework zertifiziert (Angemessenheitsbeschluss der EU-Kommission, Art. 45 DSGVO). Es werden keine Daten aus der App gesendet. Rechtsgrundlage ist das berechtigte Interesse, dich auf neue Versionen und korrigierte Fragen hinzuweisen (Art. 6 Abs. 1 lit. f DSGVO). Die automatische Prüfung lässt sich in der App jederzeit ausschalten. Die Play-Store-Version prüft nicht und hat keine Internet-Berechtigung.
 - **Google Play (nur Play-Store-Version):** Beim Herunterladen und Aktualisieren über Google Play verarbeitet Google Daten nach den eigenen Bestimmungen. Der Entwickler erhält über die Google Play Console nur zusammengefasste Statistiken ohne deine Eingaben.
 - **Vorlesen:** Tippst du auf den Lautsprecher, gibt die App den Text der Frage an die Sprachausgabe deines Handys weiter (z. B. „Google Sprachausgabe“). Je nach deren Einstellung kann sie Stimmen auch online abrufen; dann gelten die Bestimmungen des Anbieters. Andere Daten werden dabei nicht weitergegeben.
-- **Kontaktformular:** Deine Nachricht sowie Gerätemodell, Android- und App-Version gehen über dein E-Mail-Programm an kontakt@altamarcoder.de. Sie werden nur zur Bearbeitung deiner Anfrage verwendet (Art. 6 Abs. 1 lit. b und f DSGVO).
+- **Kontaktformular:** Deine Nachricht sowie Gerätemodell, Android- und App-Version gehen über dein E-Mail-Programm an kontakt@altamarcoder.de. Sie werden nur zur Bearbeitung deiner Anfrage verwendet (Art. 6 Abs. 1 lit. b und f DSGVO) und gelöscht, sobald die Anfrage erledigt ist, sofern keine gesetzliche Aufbewahrungspflicht besteht. Für den Versand gelten die Bestimmungen deines E-Mail-Anbieters.
 
 ## 4. Berechtigungen
 
@@ -39,6 +39,8 @@ Dateien liest die App nur, wenn du sie selbst auswählst (z. B. „Sicherung lad
 
 Du hast das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung, Datenübertragbarkeit und Widerspruch (Art. 15–21 DSGVO) sowie ein Beschwerderecht bei einer Datenschutz-Aufsichtsbehörde (Art. 77 DSGVO). Da alle Daten nur auf deinem Handy liegen, kannst du sie jederzeit selbst ändern, sichern oder löschen (Lernstand zurücksetzen, Werkseinstellungen oder Deinstallation).
 
+Die App richtet sich an Erwachsene, die sich auf den Einbürgerungstest vorbereiten, und ist nicht für Kinder bestimmt.
+
 ## 6. Urheberrecht und Nutzungsrechte
 
 Die App „Einbürgerungstest“ einschließlich Programmcode, Programmaufbau, Benutzeroberfläche, Gestaltung, Texten, Übersetzungen, Erklärungen, Grafiken und Logo ist urheberrechtlich geschützt, insbesondere nach §§ 2 und 69a ff. Urheberrechtsgesetz (UrhG). Alleiniger Urheber und Inhaber aller Rechte ist Alexander Wichtner (AlTaMarCoder). © 2026 Alexander Wichtner. Alle Rechte vorbehalten.
@@ -47,7 +49,7 @@ Du erhältst ein einfaches, nicht übertragbares Recht, die App für deine eigen
 
 Der Name „AlTaMarCoder“ und das Logo (weißer Coton de Tuléar) sind Kennzeichen des Urhebers. Ein Nutzungsvorbehalt für Text und Data Mining nach § 44b UrhG wird ausdrücklich erklärt. Deine eingegebenen Daten gehören dir.
 
-**Fremde Bestandteile:** Die Fragen, Antworten und Bilder stammen aus dem „Gesamtfragenkatalog zum Test ‚Leben in Deutschland‘ und zum ‚Einbürgerungstest‘“ des Bundesamts für Migration und Flüchtlinge (BAMF), Stand 07.05.2025. Die App ist kein Angebot des BAMF und steht in keiner Verbindung zu ihm. Die Übersetzungen und Erklärungen sind eine Lernhilfe der App; maßgeblich ist allein der deutsche Text. Die App enthält die Schriften Inter (© The Inter Project Authors) und IBM Plex Mono (© IBM Corp.), jeweils lizenziert unter der SIL Open Font License 1.1.
+**Fremde Bestandteile:** Die Fragen, Antworten und Bilder stammen aus dem „Gesamtfragenkatalog zum Test ‚Leben in Deutschland‘ und zum ‚Einbürgerungstest‘“ des Bundesamts für Migration und Flüchtlinge (BAMF), Stand 07.05.2025. Fotos: © Deutscher Bundestag/Achim Melde, © Deutscher Bundestag/Janine Schmitz, © Bundesregierung/Engelbert Reineke, © Bundesregierung/Richard Schulze-Vorberg (Angabe jeweils auch am Bild in der App). Wappen, Flaggen und Karten werden nur zur Wissensabfrage gezeigt, wie im amtlichen Katalog. Die App ist kein Angebot des BAMF oder einer anderen Behörde und steht in keiner Verbindung zu ihnen. Die Übersetzungen und Erklärungen sind eine Lernhilfe der App; maßgeblich ist allein der deutsche Text. Die App enthält die Schriften Inter (© The Inter Project Authors) und IBM Plex Mono (© IBM Corp.), jeweils lizenziert unter der SIL Open Font License 1.1.
 
 ## 7. Gewährleistung und Haftung
 
