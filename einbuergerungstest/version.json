@@ -1,8 +1,8 @@
 {
     "app":  "Einbürgerungstest",
-    "version":  "1.2.0",
+    "version":  "1.3.0",
     "date":  "30.11.2026",
-    "notes":  "Übersetzung wie die deutsche Frage: Die übersetzte Frage steht jetzt genauso groß da, und jede Antwort hat ihre eigene Kachel. Man kann die Frage oben auf Deutsch oder unten in der Übersetzung beantworten. Beide zählen gleich, weil die Reihenfolge der Antworten identisch ist. Richtige und falsche Antwort werden in beiden Kacheln markiert.",
-    "notes_en":  "The translation now looks like the German question, and you can answer by tapping either the German or the translated answer.",
+    "notes":  "Erklärung zu jeder Frage: Ein Tipp auf ⓘ öffnet eine kurze Erklärung auf Deutsch und Rumänisch. Sonst bleibt die Erklärung verborgen, und in der Prüfung gibt es sie nicht. Vorlesen: Der Lautsprecher liest die Frage mit allen Antworten vor, auf Deutsch oder in der Übersetzung. Dafür nutzt die App die Sprachausgabe von Android. Tagesziel und Lernerinnerung: Man wählt ein Tagesziel von 10 bis 50 F…",
+    "notes_en":  "New: explanation for every question (tap the info icon), read aloud, daily goal and learning reminder, exam readiness, resumable practice exam, reviewed Romanian translation.",
     "url":  "https://github.com/AlTaMarCoder/Einbuergerungstest/releases/latest"
 }
