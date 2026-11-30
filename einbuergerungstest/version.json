@@ -1,8 +1,8 @@
 {
     "app":  "Einbürgerungstest",
-    "version":  "1.4.3",
+    "version":  "1.5.0",
     "date":  "30.11.2026",
-    "notes":  "Hell/Dunkel mit einem Tipp: Beim Lernen und in der Prüfung steht oben rechts ein Knopf mit Sonne bzw. Mond, der zwischen heller und dunkler Anzeige umschaltet. Neue Karte unter „Häufig gebraucht“: Verwaltung → „Hell oder dunkel, Schriftgröße“. Dort wählt man Automatisch (wie das Handy), Hell oder Dunkel und die Schriftgröße.",
-    "notes_en":  "Light/dark switch with one tap while learning and in the exam.",
+    "notes":  "Weiterlernen macht da weiter, wo man aufgehört hat: Es geht mit der nächsten neuen Frage weiter. Nach je 4 neuen Fragen kommt eine Wiederholung, zuerst die falsch beantworteten. Vorher fing „Weiterlernen“ wieder bei den schon beantworteten Fragen an. „Alle der Reihe nach“ merkt sich die Stelle und macht nach der zuletzt beantworteten Frage weiter. Klarere Begriffe: Statt „Üben“ steht jetzt „Noc…",
+    "notes_en":  "Continue learning now picks up with the next new question; clearer labels; summary when you stop.",
     "url":  "https://github.com/AlTaMarCoder/Einbuergerungstest/releases/latest"
 }
