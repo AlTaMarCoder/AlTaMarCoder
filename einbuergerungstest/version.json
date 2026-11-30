@@ -1,8 +1,8 @@
 {
     "app":  "Einbürgerungstest",
-    "version":  "1.4.2",
+    "version":  "1.4.3",
     "date":  "30.11.2026",
-    "notes":  "Darstellung auf schmalen Handys korrigiert: Die Kopfzeile der Frage zeigt Nummer und Status ohne Umbruch und ohne aufgeblähtes Schildchen. Lange Antworten wie „Arbeitnehmerinnen/Arbeitnehmer“ brechen jetzt am Schrägstrich um, statt über die Kachel zu ragen. Der App-Name trennt sauber als „Einbürgerungs-test“. Geprüft für alle 460 Fragen in allen 5 Übersetzungen bei 100 %, 130 % und 150 % Schrif…",
-    "notes_en":  "Layout fixes for narrow phones: question header, long answers wrap correctly.",
+    "notes":  "Hell/Dunkel mit einem Tipp: Beim Lernen und in der Prüfung steht oben rechts ein Knopf mit Sonne bzw. Mond, der zwischen heller und dunkler Anzeige umschaltet. Neue Karte unter „Häufig gebraucht“: Verwaltung → „Hell oder dunkel, Schriftgröße“. Dort wählt man Automatisch (wie das Handy), Hell oder Dunkel und die Schriftgröße.",
+    "notes_en":  "Light/dark switch with one tap while learning and in the exam.",
     "url":  "https://github.com/AlTaMarCoder/Einbuergerungstest/releases/latest"
 }
