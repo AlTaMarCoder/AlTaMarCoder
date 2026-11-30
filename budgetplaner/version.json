@@ -1,8 +1,8 @@
 {
-  "app": "Budgetplaner",
-  "version": "0.5.0",
-  "date": "30.11.2026",
-  "notes": "Neu: Feste Posten im Monat abhaken ohne CSV-Import, Jahresplan der festen Ausgaben, Vermögen je Monat, Budgettöpfe für einen Monat (z. B. Weihnachten) oder das ganze Jahr, Topf-Vorschläge aus deinen Umsätzen.",
-  "notes_en": "New: tick off fixed items each month without a CSV import, yearly plan of fixed costs, net worth per month, budget pots for one month (e.g. Christmas) or the whole year, pot suggestions from your transactions.",
-  "url": "https://github.com/AlTaMarCoder/Budgetplaner/releases/latest"
+    "app":  "Budgetplaner",
+    "version":  "0.5.1",
+    "date":  "30.11.2026",
+    "notes":  "Neu: Feste Ausgaben und Einnahmen im Monat abhaken, Jahresplan der Posten, vierteljährliche und jährliche Posten, Budgettöpfe für einen Monat oder das ganze Jahr, Vermögen je Monat. Dazu eine ergänzte Datenschutzerklärung.",
+    "notes_en":  "New: tick off fixed expenses and income each month, yearly plan of items, quarterly and yearly items, budget pots for one month or the whole year, wealth per month. Plus an updated privacy policy.",
+    "url":  "https://github.com/AlTaMarCoder/Budgetplaner/releases/latest"
 }
