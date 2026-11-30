@@ -1,8 +1,8 @@
 {
   "app": "Budgetplaner",
-  "version": "0.4.1",
-  "date": "28.11.2026",
-  "notes": "Neu: Design wie der Stundenzettel – drei Designs im Glas-Look (Standard, Rosé, Graphit), Schrift Inter, eigene Designs im Glas-Look.",
-  "notes_en": "New: design like the timesheet app – three glass designs (Standard, Rosé, Graphite), Inter font, own designs in the glass look.",
+  "version": "0.5.0",
+  "date": "30.11.2026",
+  "notes": "Neu: Feste Posten im Monat abhaken ohne CSV-Import, Jahresplan der festen Ausgaben, Vermögen je Monat, Budgettöpfe für einen Monat (z. B. Weihnachten) oder das ganze Jahr, Topf-Vorschläge aus deinen Umsätzen.",
+  "notes_en": "New: tick off fixed items each month without a CSV import, yearly plan of fixed costs, net worth per month, budget pots for one month (e.g. Christmas) or the whole year, pot suggestions from your transactions.",
   "url": "https://github.com/AlTaMarCoder/Budgetplaner/releases/latest"
 }
