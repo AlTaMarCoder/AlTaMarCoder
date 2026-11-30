@@ -1,8 +1,8 @@
 {
     "app":  "Budgetplaner",
-    "version":  "0.5.1",
+    "version":  "0.11.1",
     "date":  "30.11.2026",
-    "notes":  "Neu: Feste Ausgaben und Einnahmen im Monat abhaken, Jahresplan der Posten, vierteljährliche und jährliche Posten, Budgettöpfe für einen Monat oder das ganze Jahr, Vermögen je Monat. Dazu eine ergänzte Datenschutzerklärung.",
-    "notes_en":  "New: tick off fixed expenses and income each month, yearly plan of items, quarterly and yearly items, budget pots for one month or the whole year, wealth per month. Plus an updated privacy policy.",
+    "notes":  "Neu: Statistik zeigt den gewählten Monat groß mit Notiz, mehrere Konten mit eigenem Kontostand, App-Sperre (auch beim Zurückholen aus dem Hintergrund) und verschlüsselte Kreditkarten. Hinweis für die alte Version 0.5: Die neue App übernimmt deren Daten nicht – vorher eine Sicherung machen.",
+    "notes_en":  "New: statistics show the selected month large with its note, several accounts with their own balance, app lock (also when returning from the background) and encrypted credit cards. Note for the old version 0.5: the new app does not take over its data – make a backup first.",
     "url":  "https://github.com/AlTaMarCoder/Budgetplaner/releases/latest"
 }
