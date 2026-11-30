@@ -1,8 +1,8 @@
 {
     "app":  "Einbürgerungstest",
-    "version":  "1.4.0",
+    "version":  "1.4.1",
     "date":  "30.11.2026",
-    "notes":  "Prüfungstermin mit Hochrechnung: Jede Person kann ihren Prüfungstag eintragen, in der Einführung oder unter Verwaltung → „Person, Bundesland und Übersetzung“. Die Startseite zeigt dann, wie viele Tage es noch sind und wie viele Fragen pro Tag dafür nötig sind. Aus dem Lerntempo der letzten 7 Tage rechnet die App aus, wann voraussichtlich alles sicher sitzt: ✓ reicht gut, wird knapp, reicht nich…",
-    "notes_en":  "New: enter your exam date – the app shows the countdown and estimates whether your learning pace is enough. Complete privacy policy.",
+    "notes":  "Urheberhinweise an den Fotos: Bei den 5 Fragen mit Fotos von Bundestag und Bundesregierung steht der Urheber jetzt unter dem Bild, wie im amtlichen Katalog. Die Fragen sind 55, 70, 181, 216 und 235. Datenschutzerklärung ergänzt: Datenübermittlung in die USA bei der Update-Prüfung (EU-US Data Privacy Framework) wie lange Kontaktanfragen gespeichert werden Beschwerderecht bei der Aufsichtsbehörde…",
+    "notes_en":  "Photo credits shown with the photos, privacy policy completed.",
     "url":  "https://github.com/AlTaMarCoder/Einbuergerungstest/releases/latest"
 }
