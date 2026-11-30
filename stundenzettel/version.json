@@ -1,8 +1,8 @@
 {
-  "app": "Stundenzettel",
-  "version": "2.6.0",
-  "date": "28.11.2026",
-  "notes": "Neu: Glas-Look für alle Designs – Standard in Petrol wie der Budgetplaner, dazu Rosé und Graphit sowie eigene Design-Dateien in ihren Farben. Neue Schrift Inter.",
-  "notes_en": "New: glass look for all designs – standard in teal like the budget planner, plus Rosé, Graphite and own design files in their colours. New Inter font.",
-  "url": "https://github.com/AlTaMarCoder/Stundenzettel/releases/latest"
+    "app":  "Stundenzettel",
+    "version":  "2.6.1",
+    "date":  "30.11.2026",
+    "notes":  "Datenschutzerklärung ergänzt: Hinweis zum EU-US Data Privacy Framework bei der Update-Prüfung, Löschung von Kontaktanfragen, Beschwerderecht. Sonst keine Änderungen.",
+    "notes_en":  "Privacy policy updated: EU-U.S. Data Privacy Framework for the update check, deletion of contact requests, right to complain. No other changes.",
+    "url":  "https://github.com/AlTaMarCoder/Stundenzettel/releases/latest"
 }
