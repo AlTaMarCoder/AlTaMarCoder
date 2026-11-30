@@ -23,11 +23,11 @@ Die Daten bleiben gespeichert, bis du sie löschst oder die App deinstallierst. 
 ## 3. Wann verlassen Daten das Handy?
 
 - **Nur wenn du es auslöst:** beim Senden per E-Mail, beim Teilen von PDF, XML, Excel-Datei, Schichtplan (Kalenderdatei), Design oder Sicherung. Empfänger und App (z. B. Gmail, WhatsApp) wählst du selbst; dort gelten deren Datenschutzbestimmungen.
-- **Update-Prüfung (nur APK-Version):** Höchstens einmal am Tag lädt die App eine kleine Versionsdatei von GitHub (raw.githubusercontent.com, GitHub Inc., USA). Dabei wird technisch bedingt die IP-Adresse deines Handys an GitHub übertragen und kann dort nach den Datenschutzbestimmungen von GitHub verarbeitet werden, auch in den USA. Es werden keine Daten aus der App gesendet. Rechtsgrundlage ist unser berechtigtes Interesse, dich auf neue Versionen und Fehlerbehebungen hinzuweisen (Art. 6 Abs. 1 lit. f DSGVO). Du kannst die automatische Prüfung in der App jederzeit ausschalten.
+- **Update-Prüfung (nur APK-Version):** Höchstens einmal am Tag lädt die App eine kleine Versionsdatei von GitHub (raw.githubusercontent.com, GitHub Inc., USA). Dabei wird technisch bedingt die IP-Adresse deines Handys an GitHub übertragen und kann dort nach den Datenschutzbestimmungen von GitHub verarbeitet werden, auch in den USA. GitHub ist nach dem EU-US Data Privacy Framework zertifiziert (Angemessenheitsbeschluss der EU-Kommission, Art. 45 DSGVO). Es werden keine Daten aus der App gesendet. Rechtsgrundlage ist unser berechtigtes Interesse, dich auf neue Versionen und Fehlerbehebungen hinzuweisen (Art. 6 Abs. 1 lit. f DSGVO). Du kannst die automatische Prüfung in der App jederzeit ausschalten.
 - **Google Play (nur Play-Store-Version):** Beim Herunterladen und Aktualisieren über Google Play verarbeitet Google Daten nach den eigenen Bestimmungen. Der Entwickler erhält über die Google Play Console nur zusammengefasste Statistiken (z. B. Anzahl der Installationen, technische Absturzberichte) ohne deine Eingaben.
 - **Google Maps und Karten-Apps:** Nur wenn du auf „In Google Maps suchen“ oder „In Karten-App anzeigen“ tippst, öffnet sich die Karten-App mit dem Namen bzw. der Adresse oder den Koordinaten deines Arbeitgebers als Suchbegriff. Dort gelten die Datenschutzbestimmungen des Anbieters (bei Google Maps: Google Ireland Limited). Teilst du einen Ort aus Google Maps an den Stundenzettel, werden Name, Adresse und ggf. Koordinaten nur auf deinem Handy gespeichert.
 - **Standortermittlung:** Den Standort ermittelt Android. Je nach Einstellung deines Handys (z. B. „Google-Standortgenauigkeit“) verarbeitet dabei der Anbieter des Betriebssystems Daten nach seinen eigenen Bestimmungen. Die App selbst sendet den Standort nicht weiter.
-- **Kontaktformular:** Deine Nachricht, ein eventueller Screenshot sowie Gerätemodell, Android-Version und App-Version gehen über dein E-Mail-Programm an kontakt@altamarcoder.de. Sie werden nur zur Bearbeitung deiner Anfrage verwendet und danach gelöscht, soweit keine gesetzlichen Aufbewahrungspflichten bestehen (Art. 6 Abs. 1 lit. b und f DSGVO).
+- **Kontaktformular:** Deine Nachricht, ein eventueller Screenshot sowie Gerätemodell, Android-Version und App-Version gehen über dein E-Mail-Programm an kontakt@altamarcoder.de. Sie werden nur zur Bearbeitung deiner Anfrage verwendet (Art. 6 Abs. 1 lit. b und f DSGVO) und gelöscht, sobald die Anfrage erledigt ist, sofern keine gesetzliche Aufbewahrungspflicht besteht. Für den Versand gelten die Bestimmungen deines E-Mail-Anbieters.
 
 ## 4. Berechtigungen
 
@@ -35,7 +35,7 @@ Benachrichtigungen, Wecker und Erinnerungen sowie Start nach dem Einschalten des
 
 ## 5. Deine Rechte
 
-Du hast das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung, Datenübertragbarkeit und Widerspruch (Art. 15–21 DSGVO). Da alle Daten nur auf deinem Handy liegen, kannst du sie jederzeit selbst ändern, exportieren (Sicherung, Excel) oder löschen: über „Persönliche Daten löschen“, durch Löschen von Profilen, über die Werkseinstellungen oder durch Deinstallieren der App (die Sicherung im Ordner Download/Stundenzettel bitte bei Bedarf selbst löschen). Bei Fragen zum Datenschutz: kontakt@altamarcoder.de. Du hast außerdem das Recht, dich bei einer Datenschutz-Aufsichtsbehörde zu beschweren, z. B. bei der Landesbeauftragten für den Datenschutz Niedersachsen.
+Du hast das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung, Datenübertragbarkeit und Widerspruch (Art. 15–21 DSGVO). Da alle Daten nur auf deinem Handy liegen, kannst du sie jederzeit selbst ändern, exportieren (Sicherung, Excel) oder löschen: über „Persönliche Daten löschen“, durch Löschen von Profilen, über die Werkseinstellungen oder durch Deinstallieren der App (die Sicherung im Ordner Download/Stundenzettel bitte bei Bedarf selbst löschen). Bei Fragen zum Datenschutz: kontakt@altamarcoder.de. Du hast außerdem das Recht, dich bei einer Datenschutz-Aufsichtsbehörde zu beschweren (Art. 77 DSGVO), z. B. bei der Landesbeauftragten für den Datenschutz Niedersachsen.
 
 ## 6. Urheberrecht und Nutzungsrechte
 
@@ -55,7 +55,7 @@ Der Name „AlTaMarCoder“ und das Logo (weißer Coton de Tuléar) sind Kennzei
 
 Die App wird kostenlos und ohne Gewähr für Richtigkeit, Vollständigkeit und ständige Verfügbarkeit bereitgestellt. Sie ist eine Hilfe zur eigenen Zeiterfassung und keine Rechts- oder Lohnberatung; maßgeblich sind Arbeitsvertrag, Tarifvertrag, gesetzliche Regeln und die Abrechnung des Arbeitgebers. Der Entwickler haftet nur für Vorsatz und grobe Fahrlässigkeit sowie unbeschränkt bei Verletzung von Leben, Körper oder Gesundheit und nach dem Produkthaftungsgesetz. Bitte sichere deine Daten regelmäßig (Verwaltung → Daten sichern).
 
-*Stand: Oktober 2026*
+*Stand: November 2026*
 
 <div class="privacy" data-notr
 
@@ -86,11 +86,11 @@ The data remains stored until you delete it or uninstall the app. Nothing is tra
 ## 3. When does data leave the phone?
 
 - **Only when you trigger it:** sending by email, sharing a PDF, XML, Excel file, shift plan (calendar file), design or backup. You choose the recipient and the app (e.g. Gmail, WhatsApp); their privacy policies apply.
-- **Update check (APK version only):** at most once a day the app downloads a small version file from GitHub (raw.githubusercontent.com, GitHub Inc., USA). For technical reasons your phone’s IP address is transmitted to GitHub and may be processed there under GitHub’s privacy policy, including in the USA. No data from the app is sent. Legal basis: our legitimate interest in informing you about new versions and bug fixes (Art. 6(1)(f) GDPR). You can turn off the automatic check below at any time.
+- **Update check (APK version only):** at most once a day the app downloads a small version file from GitHub (raw.githubusercontent.com, GitHub Inc., USA). For technical reasons your phone’s IP address is transmitted to GitHub and may be processed there under GitHub’s privacy policy, including in the USA. GitHub is certified under the EU-U.S. Data Privacy Framework (adequacy decision of the European Commission, Art. 45 GDPR). No data from the app is sent. Legal basis: our legitimate interest in informing you about new versions and bug fixes (Art. 6(1)(f) GDPR). You can turn off the automatic check below at any time.
 - **Google Play (Play Store version only):** when you download and update via Google Play, Google processes data under its own terms. The developer only receives aggregated statistics via the Google Play Console (e.g. number of installs, technical crash reports) without your entries.
 - **Google Maps and map apps:** only when you tap “Search in Google Maps” or “Show in maps app”, the map app opens with the name or address or the coordinates of your employer as search term. The provider’s privacy policy applies there (for Google Maps: Google Ireland Limited). If you share a place from Google Maps to Stundenzettel, name, address and coordinates (if any) are stored only on your phone.
 - **Location:** the location is determined by Android. Depending on your phone settings (e.g. “Google Location Accuracy”), the operating system provider processes data under its own terms. The app itself does not pass the location on.
-- **Contact form:** your message, an optional screenshot plus device model, Android version and app version are sent via your email app to kontakt@altamarcoder.de. They are used only to handle your request and deleted afterwards unless legal retention obligations apply (Art. 6(1)(b) and (f) GDPR).
+- **Contact form:** your message, an optional screenshot plus device model, Android version and app version are sent via your email app to kontakt@altamarcoder.de. They are used only to handle your request (Art. 6(1)(b) and (f) GDPR) and deleted once the request has been dealt with, unless a statutory retention obligation applies. Your email provider’s terms apply to sending.
 
 ## 4. Permissions
 
@@ -98,7 +98,7 @@ Notifications, alarms and reminders and start after switching on the phone (for 
 
 ## 5. Your rights
 
-You have the right of access, rectification, erasure, restriction of processing, data portability and objection (Art. 15–21 GDPR). As all data is stored only on your phone, you can change, export (backup, Excel) or delete it yourself at any time: via “Delete personal data”, by deleting profiles, via the factory reset or by uninstalling the app (please delete the backup in Download/Stundenzettel yourself if needed). Privacy questions: kontakt@altamarcoder.de. You also have the right to lodge a complaint with a data protection supervisory authority, e.g. the State Commissioner for Data Protection of Lower Saxony.
+You have the right of access, rectification, erasure, restriction of processing, data portability and objection (Art. 15–21 GDPR). As all data is stored only on your phone, you can change, export (backup, Excel) or delete it yourself at any time: via “Delete personal data”, by deleting profiles, via the factory reset or by uninstalling the app (please delete the backup in Download/Stundenzettel yourself if needed). Privacy questions: kontakt@altamarcoder.de. You also have the right to lodge a complaint with a data protection supervisory authority (Art. 77 GDPR), e.g. the State Commissioner for Data Protection of Lower Saxony.
 
 ## 6. Copyright and rights of use
 
@@ -118,6 +118,6 @@ The name “AlTaMarCoder” and the logo (white Coton de Tuléar) are the author
 
 The app is provided free of charge and without warranty as to accuracy, completeness or constant availability. It helps you record your own working time and is not legal or payroll advice; your employment contract, collective agreement, the law and your employer’s payroll are what count. The developer is liable only for intent and gross negligence, and without limitation for injury to life, body or health and under the Product Liability Act. Please back up your data regularly (Settings → Back up data).
 
-*Last updated: October 2026*
+*Last updated: November 2026*
 
 <
