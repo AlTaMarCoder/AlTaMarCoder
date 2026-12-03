@@ -1,8 +1,8 @@
 {
     "app":  "Einbürgerungstest",
-    "version":  "1.5.1",
-    "date":  "30.11.2026",
-    "notes":  "Anzeige korrigiert: Die Marke „neu“ steht wieder in derselben Zeile wie die Fragenummer (z. B. „Frage 13 · neu“), genau wie „noch üben“. Vorher wurde sie zu einem breiten Balken und rutschte in eine eigene Zeile.",
-    "notes_en":  "Display fixed: the label new is back on the same line as the question number, like still",
+    "version":  "1.6.0",
+    "date":  "03.12.2026",
+    "notes":  "Übersetzungen ohne deutsche Begriffe: Alle 460 Fragen wurden in allen 5 Sprachen noch einmal durchgesehen. Deutsche Begriffe wie Bundestag, Bundesrat oder Landtag stehen jetzt in der jeweiligen Sprache da, das deutsche Wort in Klammern dahinter, zum Beispiel „Parlamentul federal (Bundestag)“. Ausnahme sind Fragen, in denen die Übersetzung die Lösung verraten würde. Bei „Was ist die Bundeswehr?“…",
+    "notes_en":  "Translations reviewed: German terms now translated (German term in brackets); no hints to the solution. Start page: continue learning at the top, mock exam as its own card.",
     "url":  "https://github.com/AlTaMarCoder/Einbuergerungstest/releases/latest"
 }
