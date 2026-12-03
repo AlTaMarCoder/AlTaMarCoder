@@ -1,8 +1,8 @@
 {
     "app":  "Budgetplaner",
-    "version":  "0.11.1",
-    "date":  "30.11.2026",
-    "notes":  "Neu: Statistik zeigt den gewählten Monat groß mit Notiz, mehrere Konten mit eigenem Kontostand, App-Sperre (auch beim Zurückholen aus dem Hintergrund) und verschlüsselte Kreditkarten. Hinweis für die alte Version 0.5: Die neue App übernimmt deren Daten nicht – vorher eine Sicherung machen.",
-    "notes_en":  "New: statistics show the selected month large with its note, several accounts with their own balance, app lock (also when returning from the background) and encrypted credit cards. Note for the old version 0.5: the new app does not take over its data – make a backup first.",
+    "version":  "0.14.0",
+    "date":  "03.12.2026",
+    "notes":  "Neu: sechs Sprachen, Erinnerung am Monatsanfang, Beispieldaten zum Ausprobieren, Teilen einer CSV direkt an den Budgetplaner. Banken nur noch mit Name und Kontostand – IBAN und Kreditkarten freiwillig und verschlüsselt. Neue Seite „Was die App darf“.",
+    "notes_en":  "New: six languages, reminder at the start of the month, sample data to try out, share a CSV straight to the Budget Planner. Banks only need a name and balance – IBAN and credit cards are optional and encrypted. New page “What the app can do”.",
     "url":  "https://github.com/AlTaMarCoder/Budgetplaner/releases/latest"
 }
