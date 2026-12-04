@@ -1,8 +1,8 @@
 {
     "app":  "Budgetplaner",
-    "version":  "0.17.2",
+    "version":  "0.17.4",
     "date":  "04.12.2026",
-    "notes":  "Statistik neu geordnet: Vermögen mit Grafik oben, Kontostand darunter – mit „bisher“ (schon gebucht) und „Ende des Monats · Prognose“ (was noch kommt), aufgeklappt die letzten 12 Monate. Notiz unter der Grafik zweizeilig mit „Mehr“. Prognose zieht offene feste Ausgaben und den Rest der Budgettöpfe ab. Gehalt am Monatsende kann für den Folgemonat zählen.",
-    "notes_en":  "Statistics reordered: assets with chart on top, account balance below – with “so far” (already booked) and “end of month · forecast” (still to come), expanding to the last 12 months. Note under the chart on two lines with “More”. The forecast deducts fixed expenses still due and the rest of the budgets. Salary at the end of the month can count for the next month.",
+    "notes":  "Statistik: „↺ heute“ springt jederzeit zurück zum aktuellen Vermögen, Beträge in „So rechnet sich ein Monat“ rechtsbündig. Dazu aus 0.17: Kontostand mit „bisher“ und „Prognose Monatsende“, Prognose zieht offene Zahlungen ab, Gehalt kann für den Folgemonat zählen.",
+    "notes_en":  "Statistics: “↺ today” always jumps back to the current assets, amounts in “How a month adds up” right-aligned. Plus from 0.17: account balance with “so far” and “month-end forecast”, the forecast deducts open payments, salary can count for the next month.",
     "url":  "https://github.com/AlTaMarCoder/Budgetplaner/releases/latest"
 }
