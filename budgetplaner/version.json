@@ -1,8 +1,8 @@
 {
     "app":  "Budgetplaner",
-    "version":  "0.14.0",
-    "date":  "03.12.2026",
-    "notes":  "Neu: sechs Sprachen, Erinnerung am Monatsanfang, Beispieldaten zum Ausprobieren, Teilen einer CSV direkt an den Budgetplaner. Banken nur noch mit Name und Kontostand – IBAN und Kreditkarten freiwillig und verschlüsselt. Neue Seite „Was die App darf“.",
-    "notes_en":  "New: six languages, reminder at the start of the month, sample data to try out, share a CSV straight to the Budget Planner. Banks only need a name and balance – IBAN and credit cards are optional and encrypted. New page “What the app can do”.",
+    "version":  "0.14.1",
+    "date":  "04.12.2026",
+    "notes":  "Prognose für den laufenden Monat korrigiert: Noch offene feste Ausgaben und der Rest der Budgettöpfe gehen jetzt vom Monatsende ab. Gehalt am Monatsende kann für den Folgemonat zählen (wie die Miete). Statistik: Link „↺ heute“ einzeilig.",
+    "notes_en":  "Forecast for the current month fixed: fixed expenses still due and the rest of the budgets are now deducted from the month end. Salary at the end of the month can count for the next month (like rent). Statistics: “↺ today” link on one line.",
     "url":  "https://github.com/AlTaMarCoder/Budgetplaner/releases/latest"
 }
