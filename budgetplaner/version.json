@@ -1,8 +1,8 @@
 {
     "app":  "Budgetplaner",
-    "version":  "0.17.0",
+    "version":  "0.17.2",
     "date":  "04.12.2026",
-    "notes":  "Statistik neu geordnet: Vermögen mit Grafik oben, Kontostand darunter (aufgeklappt die letzten 12 Monate), Notiz unter der Grafik zweizeilig mit „Mehr“. Prognose für den laufenden Monat zieht jetzt noch offene feste Ausgaben und den Rest der Budgettöpfe ab. Gehalt am Monatsende kann für den Folgemonat zählen (wie die Miete).",
-    "notes_en":  "Statistics reordered: assets with chart on top, account balance below (expands to the last 12 months), note under the chart on two lines with “More”. The forecast for the current month now deducts fixed expenses still due and the rest of the budgets. Salary at the end of the month can count for the next month (like rent).",
+    "notes":  "Statistik neu geordnet: Vermögen mit Grafik oben, Kontostand darunter – mit „bisher“ (schon gebucht) und „Ende des Monats · Prognose“ (was noch kommt), aufgeklappt die letzten 12 Monate. Notiz unter der Grafik zweizeilig mit „Mehr“. Prognose zieht offene feste Ausgaben und den Rest der Budgettöpfe ab. Gehalt am Monatsende kann für den Folgemonat zählen.",
+    "notes_en":  "Statistics reordered: assets with chart on top, account balance below – with “so far” (already booked) and “end of month · forecast” (still to come), expanding to the last 12 months. Note under the chart on two lines with “More”. The forecast deducts fixed expenses still due and the rest of the budgets. Salary at the end of the month can count for the next month.",
     "url":  "https://github.com/AlTaMarCoder/Budgetplaner/releases/latest"
 }
