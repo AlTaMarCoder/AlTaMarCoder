@@ -1,8 +1,8 @@
 {
     "app":  "Budgetplaner",
-    "version":  "0.17.4",
+    "version":  "0.18.0",
     "date":  "04.12.2026",
-    "notes":  "Statistik: „↺ heute“ springt jederzeit zurück zum aktuellen Vermögen, Beträge in „So rechnet sich ein Monat“ rechtsbündig. Dazu aus 0.17: Kontostand mit „bisher“ und „Prognose Monatsende“, Prognose zieht offene Zahlungen ab, Gehalt kann für den Folgemonat zählen.",
-    "notes_en":  "Statistics: “↺ today” always jumps back to the current assets, amounts in “How a month adds up” right-aligned. Plus from 0.17: account balance with “so far” and “month-end forecast”, the forecast deducts open payments, salary can count for the next month.",
+    "notes":  "Konto-Karte zeigt jetzt, was am Monatsende übrig bleibt – ohne Gehalt, das schon für den nächsten Monat eingegangen ist. „So rechnet sich …“ lässt sich mit ‹ › oder Wischen durch alle Monate blättern und zeigt, ob das Vermögen gewachsen oder gesunken ist.",
+    "notes_en":  "The account card now shows what is left at the end of each month – without salary that already arrived for the next month. “How it adds up” can be browsed month by month with ‹ › or swiping and shows whether net worth increased or decreased.",
     "url":  "https://github.com/AlTaMarCoder/Budgetplaner/releases/latest"
 }
