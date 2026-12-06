@@ -1,8 +1,8 @@
 {
     "app": "Budgetplaner",
-    "version": "0.18.4",
+    "version": "0.18.5",
     "date": "06.12.2026",
-    "notes": "Variabel zeigt jetzt oben wie Fest „ausgegeben“ und „noch offen“ (in vergangenen Monaten „nicht ausgegeben“, dazu „über Budget“). Außerdem aus 0.18.3: Statistik mit drei Kacheln und Notiz-Knopf, korrigierte Rechnung, Variabel voll oder als Prognose, Import mit Zuordnung.",
-    "notes_en": "Variable now shows “spent” and “still open” at the top like fixed costs (past months: “not spent”, plus “over budget”). Also from 0.18.3: statistics with three tiles and a note button, corrected calculation, variable budgets in full or as forecast, import with categories.",
+    "notes": "Einmalige Datenreparatur: Ausgaben, die versehentlich bei einer Einnahme standen, werden neu zugeordnet. Regeln ordnen Ausgaben nie mehr einer Einnahme zu. Der Import kann fehlende Positionen selbst anlegen.",
+    "notes_en": "One-time data repair: expenses that were wrongly assigned to an income item are reassigned. Rules never assign expenses to an income item again. Import can create missing items.",
     "url": "https://github.com/AlTaMarCoder/Budgetplaner/releases/latest"
 }
