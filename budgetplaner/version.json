@@ -1,8 +1,8 @@
 {
     "app": "Budgetplaner",
-    "version": "0.18.5",
+    "version": "0.18.6",
     "date": "06.12.2026",
-    "notes": "Einmalige Datenreparatur: Ausgaben, die versehentlich bei einer Einnahme standen, werden neu zugeordnet. Regeln ordnen Ausgaben nie mehr einer Einnahme zu. Der Import kann fehlende Positionen selbst anlegen.",
-    "notes_en": "One-time data repair: expenses that were wrongly assigned to an income item are reassigned. Rules never assign expenses to an income item again. Import can create missing items.",
+    "notes": "Vermögen zeigt jetzt „angelegt / noch offen“ für den Sparplan, Kredite „bezahlt / noch offen“ für die Raten. Dazu aus 0.18.5: einmalige Datenreparatur (Ausgaben bei Einnahmen werden neu zugeordnet), Import legt fehlende Positionen an.",
+    "notes_en": "Assets now show “invested / still open” for the savings plan, loans “paid / still open” for the instalments. Also from 0.18.5: one-time data repair (expenses on income items are reassigned), import creates missing items.",
     "url": "https://github.com/AlTaMarCoder/Budgetplaner/releases/latest"
 }
