@@ -1,8 +1,8 @@
 {
     "app":  "Budgetplaner",
-    "version":  "0.18.0",
-    "date":  "04.12.2026",
-    "notes":  "Konto-Karte zeigt jetzt, was am Monatsende übrig bleibt – ohne Gehalt, das schon für den nächsten Monat eingegangen ist. „So rechnet sich …“ lässt sich mit ‹ › oder Wischen durch alle Monate blättern und zeigt, ob das Vermögen gewachsen oder gesunken ist.",
-    "notes_en":  "The account card now shows what is left at the end of each month – without salary that already arrived for the next month. “How it adds up” can be browsed month by month with ‹ › or swiping and shows whether net worth increased or decreased.",
+    "version":  "0.18.2",
+    "date":  "06.12.2026",
+    "notes":  "Beträge bei Einnahmen, Fest, Variabel und Vermögen mit einem Tipp aktualisieren – nur für einen Monat oder auch für die Folgemonate. Neu: alle Buchungen ansehen, suchen und umbuchen. Die Zurück-Taste springt zum vorigen Reiter. „Bleibt Ende … (Prognose)“ zeigt die Rechnung. Tagessicherungen lassen sich löschen.",
+    "notes_en":  "Update amounts for income, fixed, variable and assets with one tap – for one month only or for the following months too. New: view, search and reassign all transactions. The back button returns to the previous tab. “Left at end of …” shows the calculation. Daily backups can be deleted.",
     "url":  "https://github.com/AlTaMarCoder/Budgetplaner/releases/latest"
 }
