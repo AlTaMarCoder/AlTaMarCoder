@@ -1,8 +1,8 @@
 {
     "app": "Budgetplaner",
-    "version": "0.18.8",
+    "version": "0.19.0",
     "date": "06.12.2026",
-    "notes": "Statistik passt auf jedes Handy, Notiz-Knopf neben „1 J. · 5 J. · Alles“. In „So rechnet sich …“ lässt sich „schon im Vormonat gebucht“ antippen und zeigt die einzelnen Buchungen (z. B. Gehalt, Miete). Schalter werden nicht mehr gestaucht.",
-    "notes_en": "Statistics fit every phone, note button next to “1 y · 5 y · All”. In “How it adds up”, “already booked last month” can be tapped to show the individual transactions (e.g. salary, rent). Switches no longer get squeezed.",
+    "notes": "Neu: Simulation (Max Mustermann, zwei Jahre Daten in allen Reitern) – im Einrichtungsassistenten und in der Verwaltung; deine echten Daten bleiben unverändert. Sachwerte wie ein Auto: Kauf aus Buchungen, Schalter „Im Vermögen berücksichtigen“, Abschreibung und Verkauf. Neue Positionen bekommen den Durchschnitt der letzten Monate als Vorschlag. Erstattungen heißen „zurückerstattet“, Listen zeigen das Datum mit Jahr.",
+    "notes_en": "New: simulation (Max Mustermann, two years of data in every tab) – in the setup assistant and in settings; your real data stays untouched. Tangible assets like a car: purchase from transactions, switch “Count in net worth”, depreciation and sale. New items get the average of recent months as a suggestion. Refunds show as “refunded”, lists show the date with year.",
     "url": "https://github.com/AlTaMarCoder/Budgetplaner/releases/latest"
 }
