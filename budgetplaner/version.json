@@ -1,8 +1,8 @@
 {
     "app":  "Budgetplaner",
-    "version":  "0.18.2",
+    "version":  "0.18.3",
     "date":  "06.12.2026",
-    "notes":  "Beträge bei Einnahmen, Fest, Variabel und Vermögen mit einem Tipp aktualisieren – nur für einen Monat oder auch für die Folgemonate. Neu: alle Buchungen ansehen, suchen und umbuchen. Die Zurück-Taste springt zum vorigen Reiter. „Bleibt Ende … (Prognose)“ zeigt die Rechnung. Tagessicherungen lassen sich löschen.",
-    "notes_en":  "Update amounts for income, fixed, variable and assets with one tap – for one month only or for the following months too. New: view, search and reassign all transactions. The back button returns to the previous tab. “Left at end of …” shows the calculation. Daily backups can be deleted.",
+    "notes":  "Statistik auf einen Blick: drei Kacheln oben (So rechnet sich, Bleibt Ende Monat und Folgemonat), Notiz-Knopf. „So rechnet sich“ zählt Gehalt aus dem Vormonat nicht mehr doppelt. Variabel: eingetragenes Budget zählt voll, je Topf auch als Prognose nach Tagen. Buchungslisten besser lesbar, Import mit Zuordnung.",
+    "notes_en":  "Statistics at a glance: three tiles at the top (how it adds up, left at end of this and next month), note button. “How it adds up” no longer counts last month's salary twice. Variable: your budget counts in full, or per pot as a forecast by remaining days. Easier-to-read transaction lists, import with categories.",
     "url":  "https://github.com/AlTaMarCoder/Budgetplaner/releases/latest"
 }
