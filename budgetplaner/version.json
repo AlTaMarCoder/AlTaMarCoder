@@ -1,8 +1,8 @@
 {
     "app": "Budgetplaner",
-    "version": "0.18.7",
+    "version": "0.18.8",
     "date": "06.12.2026",
-    "notes": "Geld verliehen: Auszahlungen werden erkannt und zählen nicht mehr als Ausgabe. Import: Zuordnungen aus der Datei gehen vor und gelten auch für schon vorhandene Buchungen. „Zählt für den Folgemonat“ auch beim Zuordnen von Hand. Dazu aus 0.18.5/0.18.6: Datenreparatur, Vermögen und Kredite mit offen/bezahlt.",
-    "notes_en": "Money lent: payouts are recognised and no longer count as expenses. Import: categories from the file take priority and also apply to existing transactions. “Counts for next month” also when assigning by hand. Plus from 0.18.5/0.18.6: data repair, assets and loans with open/paid.",
+    "notes": "Statistik passt auf jedes Handy, Notiz-Knopf neben „1 J. · 5 J. · Alles“. In „So rechnet sich …“ lässt sich „schon im Vormonat gebucht“ antippen und zeigt die einzelnen Buchungen (z. B. Gehalt, Miete). Schalter werden nicht mehr gestaucht.",
+    "notes_en": "Statistics fit every phone, note button next to “1 y · 5 y · All”. In “How it adds up”, “already booked last month” can be tapped to show the individual transactions (e.g. salary, rent). Switches no longer get squeezed.",
     "url": "https://github.com/AlTaMarCoder/Budgetplaner/releases/latest"
 }
