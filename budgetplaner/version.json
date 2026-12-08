@@ -1,8 +1,8 @@
 {
     "app": "Budgetplaner",
-    "version": "0.20.0",
+    "version": "0.21.0",
     "date": "08.12.2026",
-    "notes": "Die Statistik rechnet Gehalt, Miete und andere Zahlungen mit „Zählt für den Folgemonat“ jetzt in dem Monat, für den sie gelten. „So rechnet sich“ zeigt das volle Gehalt bei den Einnahmen, die Korrekturzeile „schon im … gebucht“ entfällt. Der Kontostand bleibt wie bei der Bank. Außerdem lässt sich ein Monatswert der früheren Liste per Importdatei korrigieren.",
-    "notes_en": "Statistics now count salary, rent and other payments marked “counts for the next month” in the month they belong to. “How it adds up” shows the full salary under income, and the correction line “already booked in …” is gone. The account balance still matches the bank. A month of the earlier history list can now be corrected via the import file.",
+    "notes": "Beim Sachwert (z. B. Auto) lassen sich Kaufpreis und Kaufmonat jetzt selbst eintragen – die Abschreibung rechnet ab diesem Monat. Außerdem gibt es den Schalter „Im Vermögen berücksichtigen“ bei jedem Vermögenseintrag (Aktien, Anlagen, Geld verliehen, Sachwerte): Ausgeschaltet bleibt der Eintrag sichtbar, zählt aber nicht in Summe, Verlauf und Prognose.",
+    "notes_en": "For physical assets (e.g. a car) you can now enter the purchase price and month yourself – depreciation starts from that month. There is also a “Count in net worth” switch on every asset (shares, investments, money lent, physical assets): switched off, the entry stays visible but is left out of the total, history and forecast.",
     "url": "https://github.com/AlTaMarCoder/Budgetplaner/releases/latest"
 }
