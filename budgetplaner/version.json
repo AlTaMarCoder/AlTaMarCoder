@@ -1,8 +1,8 @@
 {
     "app": "Budgetplaner",
-    "version": "0.22.0",
+    "version": "0.23.0",
     "date": "08.12.2026",
-    "notes": "Monat direkt wählen: Den Monatsnamen oben antippen – Jahr und Monat auswählen, „Heute“ springt zurück. Nach links oder rechts wischen wechselt den Monat. Außerdem ist der Hinweis bei den Einnahmen in „So rechnet sich“ verständlicher, wenn sich Gehalt für diesen und den nächsten Monat ausgleichen.",
-    "notes_en": "Pick a month directly: tap the month name at the top, choose year and month, “Today” jumps back. Swipe left or right to change the month. The income hint in “How it adds up” is clearer when this month’s and next month’s salary cancel each other out.",
+    "notes": "Alle Auswahlfelder öffnen jetzt eine Liste im Glas-Look statt des grauen Android-Menüs. Monatsfelder wie „Gekauft im“, „Verkauft“ oder „Ab Monat“ öffnen die Monatsauswahl mit Jahr und zwölf Monaten; das Jahr lässt sich antippen und aus einer Übersicht wählen.",
+    "notes_en": "All selection fields now open a list in the glass style instead of the grey Android menu. Month fields such as “Bought in”, “Sold” or “From month” open the month picker with year and twelve months; tap the year to choose from an overview.",
     "url": "https://github.com/AlTaMarCoder/Budgetplaner/releases/latest"
 }
