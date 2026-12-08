@@ -1,8 +1,8 @@
 {
     "app": "Budgetplaner",
-    "version": "0.21.0",
+    "version": "0.22.0",
     "date": "08.12.2026",
-    "notes": "Beim Sachwert (z. B. Auto) lassen sich Kaufpreis und Kaufmonat jetzt selbst eintragen – die Abschreibung rechnet ab diesem Monat. Außerdem gibt es den Schalter „Im Vermögen berücksichtigen“ bei jedem Vermögenseintrag (Aktien, Anlagen, Geld verliehen, Sachwerte): Ausgeschaltet bleibt der Eintrag sichtbar, zählt aber nicht in Summe, Verlauf und Prognose.",
-    "notes_en": "For physical assets (e.g. a car) you can now enter the purchase price and month yourself – depreciation starts from that month. There is also a “Count in net worth” switch on every asset (shares, investments, money lent, physical assets): switched off, the entry stays visible but is left out of the total, history and forecast.",
+    "notes": "Monat direkt wählen: Den Monatsnamen oben antippen – Jahr und Monat auswählen, „Heute“ springt zurück. Nach links oder rechts wischen wechselt den Monat. Außerdem ist der Hinweis bei den Einnahmen in „So rechnet sich“ verständlicher, wenn sich Gehalt für diesen und den nächsten Monat ausgleichen.",
+    "notes_en": "Pick a month directly: tap the month name at the top, choose year and month, “Today” jumps back. Swipe left or right to change the month. The income hint in “How it adds up” is clearer when this month’s and next month’s salary cancel each other out.",
     "url": "https://github.com/AlTaMarCoder/Budgetplaner/releases/latest"
 }
