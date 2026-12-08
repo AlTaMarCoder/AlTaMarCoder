@@ -1,8 +1,8 @@
 {
     "app": "Budgetplaner",
-    "version": "0.19.1",
+    "version": "0.20.0",
     "date": "08.12.2026",
-    "notes": "Die Importdatei kann jetzt mehr: Die Spalte „posten_name“ benennt eine vorhandene Position oder einen Sachwert um, die neue Spalte „verkauft“ trägt bei einem Sachwert den Verkaufsmonat ein. So lassen sich Korrekturen gesammelt einspielen, ohne alles einzeln in der App einzustellen.",
-    "notes_en": "The import file can do more now: the column “posten_name” renames an existing item or tangible asset, and the new column “verkauft” sets the month an asset was sold. Corrections can be applied in one go instead of one by one in the app.",
+    "notes": "Die Statistik rechnet Gehalt, Miete und andere Zahlungen mit „Zählt für den Folgemonat“ jetzt in dem Monat, für den sie gelten. „So rechnet sich“ zeigt das volle Gehalt bei den Einnahmen, die Korrekturzeile „schon im … gebucht“ entfällt. Der Kontostand bleibt wie bei der Bank. Außerdem lässt sich ein Monatswert der früheren Liste per Importdatei korrigieren.",
+    "notes_en": "Statistics now count salary, rent and other payments marked “counts for the next month” in the month they belong to. “How it adds up” shows the full salary under income, and the correction line “already booked in …” is gone. The account balance still matches the bank. A month of the earlier history list can now be corrected via the import file.",
     "url": "https://github.com/AlTaMarCoder/Budgetplaner/releases/latest"
 }
