@@ -1,8 +1,8 @@
 {
     "app": "Budgetplaner",
-    "version": "0.27.1",
+    "version": "0.27.2",
     "date": "16.12.2026",
-    "notes": "Statistik wackelt nicht mehr: Notiz-Knopf nur noch mit 📝 und Monat, fest an seinem Platz. „So rechnet sich …“ ist in jedem Monat gleich aufgebaut, ganz unten steht, um wie viel das Vermögen gegenüber dem Vormonat gewachsen ist; „Sonstiges & Wertänderung“ ist grün oder orange und aufklappbar. Einnahmen und feste Ausgaben: Antippen zeigt die einzelnen Buchungen (z. B. sonstige Gutschriften). „Letzte 12 Monate“ unter „Bleibt Ende …“ entfernt.",
-    "notes_en": "Statistics no longer jump: the note button shows only 📝 and the month and stays in place. “How it adds up” looks the same for every month, with the change in net worth versus last month at the bottom; “Other & value change” is green or orange and can be expanded. Income and fixed costs: tapping shows the individual bookings (e.g. other credits). “Last 12 months” under “Left at month end” removed.",
+    "notes": "„So rechnet sich …“ ist in jedem Monat gleich hoch: „Sonstiges & Wertänderung“ steht immer zweizeilig, „davon noch offen“ ist entfallen. Dazu aus 0.26/0.27: Notiz-Knopf nur mit 📝 und Monat, fest an seinem Platz; Vermögenszuwachs ganz unten in jedem Monat; Einnahmen und feste Ausgaben zeigen beim Antippen die einzelnen Buchungen; „Letzte 12 Monate“ entfernt.",
+    "notes_en": "“How it adds up” has the same height in every month: “Other & value change” always takes two lines, “still open” notes are gone. Also from 0.26/0.27: note button shows only 📝 and the month and stays in place; change in net worth at the bottom of every month; tapping income and fixed costs shows the individual bookings; “Last 12 months” removed.",
     "url": "https://github.com/AlTaMarCoder/Budgetplaner/releases/latest"
 }
