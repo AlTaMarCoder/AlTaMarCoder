@@ -1,8 +1,8 @@
 {
     "app": "Budgetplaner",
-    "version": "0.27.2",
+    "version": "0.27.3",
     "date": "16.12.2026",
-    "notes": "„So rechnet sich …“ ist in jedem Monat gleich hoch: „Sonstiges & Wertänderung“ steht immer zweizeilig, „davon noch offen“ ist entfallen. Dazu aus 0.26/0.27: Notiz-Knopf nur mit 📝 und Monat, fest an seinem Platz; Vermögenszuwachs ganz unten in jedem Monat; Einnahmen und feste Ausgaben zeigen beim Antippen die einzelnen Buchungen; „Letzte 12 Monate“ entfernt.",
-    "notes_en": "“How it adds up” has the same height in every month: “Other & value change” always takes two lines, “still open” notes are gone. Also from 0.26/0.27: note button shows only 📝 and the month and stays in place; change in net worth at the bottom of every month; tapping income and fixed costs shows the individual bookings; “Last 12 months” removed.",
+    "notes": "„So rechnet sich …“: nach rechts wischen geht in die Zukunft, nach links in die Vergangenheit; Saveback und Sparplan kurz beschriftet. Dazu aus 0.26/0.27: Rechnung in jedem Monat gleich hoch, Vermögenszuwachs ganz unten, Notiz-Knopf fest an seinem Platz, Einnahmen und feste Ausgaben zeigen beim Antippen die einzelnen Buchungen, „Letzte 12 Monate“ entfernt.",
+    "notes_en": "“How it adds up”: swipe right for later months, left for earlier ones; Saveback and savings plan with short labels. Also from 0.26/0.27: same height in every month, change in net worth at the bottom, note button stays in place, tapping income and fixed costs shows the individual bookings, “Last 12 months” removed.",
     "url": "https://github.com/AlTaMarCoder/Budgetplaner/releases/latest"
 }
