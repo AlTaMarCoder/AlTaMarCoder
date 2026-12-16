@@ -1,8 +1,8 @@
 {
     "app": "Budgetplaner",
-    "version": "0.25.0",
+    "version": "0.27.1",
     "date": "16.12.2026",
-    "notes": "„So rechnet sich …“ zeigt im laufenden Monat: Vermögen jetzt minus was noch offen ist = Vermögen am Monatsende, dazu den Zuwachs gegenüber dem Vormonat und darunter den ganzen Monat im Überblick; „Sonstiges und Wertänderung“ lässt sich aufklappen. Außerdem: Notizen aller Monate ändern (auch in der Verwaltung), Einnahmen-Gruppen wie „Sonstiges“ stehen unten, „Früher (nicht mehr aktiv)“ ist entfallen.",
-    "notes_en": "“How it adds up” now shows for the current month: net worth now minus what is still open = net worth at month end, plus the change versus last month and the whole month at a glance below; “Other and value change” can be expanded. Also: edit notes of any month (also in settings), income groups such as “Other” are listed last, “Earlier (no longer active)” is gone.",
+    "notes": "Statistik wackelt nicht mehr: Notiz-Knopf nur noch mit 📝 und Monat, fest an seinem Platz. „So rechnet sich …“ ist in jedem Monat gleich aufgebaut, ganz unten steht, um wie viel das Vermögen gegenüber dem Vormonat gewachsen ist; „Sonstiges & Wertänderung“ ist grün oder orange und aufklappbar. Einnahmen und feste Ausgaben: Antippen zeigt die einzelnen Buchungen (z. B. sonstige Gutschriften). „Letzte 12 Monate“ unter „Bleibt Ende …“ entfernt.",
+    "notes_en": "Statistics no longer jump: the note button shows only 📝 and the month and stays in place. “How it adds up” looks the same for every month, with the change in net worth versus last month at the bottom; “Other & value change” is green or orange and can be expanded. Income and fixed costs: tapping shows the individual bookings (e.g. other credits). “Last 12 months” under “Left at month end” removed.",
     "url": "https://github.com/AlTaMarCoder/Budgetplaner/releases/latest"
 }
