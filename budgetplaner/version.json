@@ -1,8 +1,8 @@
 {
     "app": "Budgetplaner",
-    "version": "0.23.0",
-    "date": "08.12.2026",
-    "notes": "Alle Auswahlfelder öffnen jetzt eine Liste im Glas-Look statt des grauen Android-Menüs. Monatsfelder wie „Gekauft im“, „Verkauft“ oder „Ab Monat“ öffnen die Monatsauswahl mit Jahr und zwölf Monaten; das Jahr lässt sich antippen und aus einer Übersicht wählen.",
-    "notes_en": "All selection fields now open a list in the glass style instead of the grey Android menu. Month fields such as “Bought in”, “Sold” or “From month” open the month picker with year and twelve months; tap the year to choose from an overview.",
+    "version": "0.25.0",
+    "date": "16.12.2026",
+    "notes": "„So rechnet sich …“ zeigt im laufenden Monat: Vermögen jetzt minus was noch offen ist = Vermögen am Monatsende, dazu den Zuwachs gegenüber dem Vormonat und darunter den ganzen Monat im Überblick; „Sonstiges und Wertänderung“ lässt sich aufklappen. Außerdem: Notizen aller Monate ändern (auch in der Verwaltung), Einnahmen-Gruppen wie „Sonstiges“ stehen unten, „Früher (nicht mehr aktiv)“ ist entfallen.",
+    "notes_en": "“How it adds up” now shows for the current month: net worth now minus what is still open = net worth at month end, plus the change versus last month and the whole month at a glance below; “Other and value change” can be expanded. Also: edit notes of any month (also in settings), income groups such as “Other” are listed last, “Earlier (no longer active)” is gone.",
     "url": "https://github.com/AlTaMarCoder/Budgetplaner/releases/latest"
 }
