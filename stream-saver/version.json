@@ -1,0 +1,8 @@
+{
+    "app":  "Stream Saver",
+    "version":  "1.5.0",
+    "date":  "18.12.2026",
+    "notes":  "Neu: automatische Update-Prüfung. Stream Saver zeigt im Popup einen Hinweis, sobald es eine neue Version gibt.",
+    "notes_en":  "New: automatic update check. Stream Saver shows a notice in the popup when a new version is available.",
+    "url":  "https://www.wichtner.de/apps/stream-saver/"
+}
