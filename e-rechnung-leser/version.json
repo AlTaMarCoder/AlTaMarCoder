@@ -1,0 +1,8 @@
+{
+    "app":  "E-Rechnung-Leser",
+    "version":  "1.1.0",
+    "date":  "18.12.2026",
+    "notes":  "Rechnungsdaten zum Kopieren, ZUGFeRD-PDF einlesen, GiroCode im PDF, Prüfung von IBAN, USt-IdNr. und Leitweg-ID, Warnung bei doppelten Rechnungen, sprechende Dateinamen.",
+    "notes_en":  "Invoice data to copy, read ZUGFeRD PDFs, GiroCode in the PDF, check of IBAN, VAT ID and Leitweg-ID, warning for duplicate invoices, descriptive file names.",
+    "url":  "https://github.com/AlTaMarCoder/E-Rechnung-Leser/releases/latest"
+}
