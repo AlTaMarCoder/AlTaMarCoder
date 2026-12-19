@@ -1,8 +1,8 @@
 {
     "app":  "Stream Saver",
-    "version":  "1.5.0",
-    "date":  "18.12.2026",
-    "notes":  "Neu: automatische Update-Prüfung. Stream Saver zeigt im Popup einen Hinweis, sobald es eine neue Version gibt.",
-    "notes_en":  "New: automatic update check. Stream Saver shows a notice in the popup when a new version is available.",
+    "version":  "1.6.0",
+    "date":  "19.12.2026",
+    "notes":  "Neu: Stream Saver findet jetzt auch Audio (z. B. Podcasts und Radio) und speichert auf Wunsch als MP3 oder WAV. Bei Videos lässt sich nur der Ton als M4A, MP3 oder WAV speichern.",
+    "notes_en":  "New: Stream Saver now also finds audio (e.g. podcasts and radio) and can save it as MP3 or WAV. For videos you can save just the sound as M4A, MP3 or WAV.",
     "url":  "https://www.wichtner.de/apps/stream-saver/"
 }
