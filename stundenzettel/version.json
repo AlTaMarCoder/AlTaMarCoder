@@ -1,8 +1,8 @@
 {
-    "app":  "Stundenzettel",
-    "version":  "2.6.1",
-    "date":  "30.11.2026",
-    "notes":  "Datenschutzerklärung ergänzt: Hinweis zum EU-US Data Privacy Framework bei der Update-Prüfung, Löschung von Kontaktanfragen, Beschwerderecht. Sonst keine Änderungen.",
-    "notes_en":  "Privacy policy updated: EU-U.S. Data Privacy Framework for the update check, deletion of contact requests, right to complain. No other changes.",
-    "url":  "https://github.com/AlTaMarCoder/Stundenzettel/releases/latest"
+  "app": "Stundenzettel",
+  "version": "2.7.0",
+  "date": "29.12.2026",
+  "notes": "Eingaben gehen beim Wechsel von Monat, Profil oder App nicht mehr verloren. Bei einer 6-Tage-Woche wird ein Feiertag am Samstag gutgeschrieben. Eine 24-Stunden-Schicht lässt sich bestätigen. Dateien werden vor dem Laden streng geprüft, das PDF zeigt kein „NaN“ mehr. Besser lesbar auf kleinen Handys und mit großer Schrift, neues Design „Lila“. Bitte vor dem Update eine Sicherung speichern.",
+  "notes_en": "Entries are no longer lost when you switch month, profile or app. With a 6-day week, a public holiday on a Saturday is credited. A 24-hour shift can be confirmed. Files are strictly checked before loading, and the PDF no longer shows “NaN”. Easier to read on small phones and with large text, new “Purple” design. Please save a backup before updating.",
+  "url": "https://github.com/AlTaMarCoder/Stundenzettel/releases/latest"
 }
