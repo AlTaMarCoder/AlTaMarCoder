@@ -1,8 +1,8 @@
 {
-    "app": "Budgetplaner",
-    "version": "0.27.3",
-    "date": "16.12.2026",
-    "notes": "„So rechnet sich …“: nach rechts wischen geht in die Zukunft, nach links in die Vergangenheit; Saveback und Sparplan kurz beschriftet. Dazu aus 0.26/0.27: Rechnung in jedem Monat gleich hoch, Vermögenszuwachs ganz unten, Notiz-Knopf fest an seinem Platz, Einnahmen und feste Ausgaben zeigen beim Antippen die einzelnen Buchungen, „Letzte 12 Monate“ entfernt.",
-    "notes_en": "“How it adds up”: swipe right for later months, left for earlier ones; Saveback and savings plan with short labels. Also from 0.26/0.27: same height in every month, change in net worth at the bottom, note button stays in place, tapping income and fixed costs shows the individual bookings, “Last 12 months” removed.",
-    "url": "https://github.com/AlTaMarCoder/Budgetplaner/releases/latest"
+  "app": "Budgetplaner",
+  "version": "0.28.0",
+  "date": "29.12.2026",
+  "notes": "Rechnung verbessert: Haken, Kredite, Rückzahlungen und Rücklastschriften zählen nicht mehr doppelt oder falsch. Ist unklar, ob Geld schon im Kontostand steckt, fragt die App. Einzelne Summen können sich dadurch ändern. Neu: Sicherungs-Passwort für verschlüsselte Sicherungen (bitte gut aufschreiben), strengere Prüfung beim Laden, bessere App-Sperre, Design „Lila“. Bitte vor dem Update eine Sicherung speichern.",
+  "notes_en": "Better calculations: ticks, loans, repayments and returned debits are no longer counted twice or wrongly. If it is unclear whether money is already in the balance, the app asks. Some totals may change. New: backup password for encrypted backups (write it down), stricter checks when loading, better app lock, “Purple” design. Please save a backup before updating.",
+  "url": "https://github.com/AlTaMarCoder/Budgetplaner/releases/latest"
 }
