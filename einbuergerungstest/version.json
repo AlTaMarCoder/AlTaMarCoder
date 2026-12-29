@@ -1,8 +1,8 @@
 {
-    "app":  "Einbürgerungstest",
-    "version":  "1.7.1",
-    "date":  "04.12.2026",
-    "notes":  "Probeprüfung repariert: Seit 1.5.3 erschien in der Prüfung keine Frage, man konnte nichts beantworten. Jetzt werden Frage und Antworten wieder angezeigt. Ursache: Die neue Karte „Probeprüfung“ auf der Startseite hatte dieselbe interne Kennung wie der Bereich für die Prüfungsfrage. Ein neuer Test findet solche doppelten Kennungen künftig vor jeder Veröffentlichung.",
-    "notes_en":  "Fix: the mock exam shows its questions again.",
-    "url":  "https://github.com/AlTaMarCoder/Einbuergerungstest/releases/latest"
+  "app": "Einbürgerungstest",
+  "version": "1.8.0",
+  "date": "29.12.2026",
+  "notes": "Jede Person hat ihre eigene Probeprüfung, und beim Unterbrechen hält die Uhr an. „Richtig“ oder „Falsch“ und das Ergebnis sind sofort zu sehen. Bessere Darstellung auf kleinen Handys und mit großer Schrift, sichereres Laden von Sicherungen, neues Design „Lila“.",
+  "notes_en": "Each person has their own mock exam, and the clock stops when you pause. “Right” or “wrong” and the result are visible at once. Better display on small phones and with large text, safer loading of backups, new “Purple” design.",
+  "url": "https://github.com/AlTaMarCoder/Einbuergerungstest/releases/latest"
 }
